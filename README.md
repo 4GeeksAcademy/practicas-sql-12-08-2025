@@ -1,0 +1,1 @@
+# practicas-sql-12-08-2025
